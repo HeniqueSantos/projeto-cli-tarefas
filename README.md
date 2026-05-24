@@ -110,15 +110,6 @@ Tarefa concluida!
 
 ---
 
-## Próximos passos
-
-Este projeto é a **Fase 1** de um roadmap de estudos. As próximas fases são:
-
-- **Fase 2** — Reescrever como API REST com Spring Boot + PostgreSQL
-- **Fase 3** — Adicionar autenticação com Spring Security + JWT
-- **Fase 4** — Frontend em React consumindo a API
-
----
 
 ## Autor
 
